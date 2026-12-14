@@ -1,5 +1,7 @@
 # Google AI Field Notes
 
+> **Note, 26 November 2026.** C.O.R.E., the framework these recipes build on, is retired by Anchor Point Labs. This repository stays up for the field notes themselves.
+
 Field notes, not framework. Three skills and three recipes distilled from a conversation with Paul Lipkin ("Paul J. Lipsky" on YouTube, via the Callum Johnson Show) on the Google AI suite — Gemini, Notebook LM, and Google AI Studio.
 
 This repo is deliberately separate from our framework products — [prompt-playbook](https://github.com/anchorpointlabs/prompt-playbook), [anchor-files](https://github.com/anchorpointlabs/anchor-files), and [agent-skills](https://github.com/anchorpointlabs/agent-skills). Those are the system. This is what a real operator does with it.
